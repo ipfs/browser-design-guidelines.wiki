@@ -1,14 +1,6 @@
 
 # Stakeholders workshop
 
-Intent
-
-[Stakeholders-workshop](##Workshop-format-and-intent)
-
-Workshop format
-
-Findings
-
 # Competitive landscape survey
 
 [Firefox 70.0.1][1]
