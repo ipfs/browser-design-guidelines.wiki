@@ -1,6 +1,12 @@
 
 # Stakeholders workshop
 
+Intent
+
+Workshop format
+
+Findings
+
 # Competitive landscape survey
 
 Firefox 70.0.1
