@@ -3,6 +3,8 @@
 
 Intent
 
+[Stakeholders-workshop](##Workshop-format-and-intent)
+
 Workshop format
 
 Findings
