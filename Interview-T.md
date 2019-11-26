@@ -1,8 +1,8 @@
+
 21 Nov 2019
 
 Expert
 
-## Summary
 T is working on cryptography and protocol level development.
 
 ## Key findings

@@ -23,13 +23,13 @@
 
 ## Expert interviews
 
-Ed 1
+[**Ed 1**][8] is an experienced developer working on archival systems for cultural heritage institutions and museums and very involved in working with P2P protocols and file stores. While working heavily in the sector Ed is very skeptical about user uptake for P2P technologies and think efforts should be instead concentrated on the academic and scientific sectors.
 
-Ed 2
+**[Ed 2][9]** is a principal designer at a large and longstanding software company and been working on browsers for the past ten years. He is wary of how p2p will be accepted and keen for it to be well thought out in terms of context and use.
 
-James
+[**James**][10] works as a browser design for a new and innovative software company focused on privacy and new web business models. He feels that security around where you are with whom you’re connected on the web is generally not well understood by most users but there are also new opportunities for designing around data control.
 
-T
+[**T**][11] is working on cryptography and protocol level development.
 
 [1]:	Interview-Aleks
 [2]:	Interview-Basil
@@ -38,3 +38,7 @@ T
 [5]:	Interview-Jon
 [6]:	Interview-Matthew
 [7]:	Interview-Nina
+[8]:	Interview-Ed1
+[9]:	Interview-Ed2
+[10]:	Interview-James
+[11]:	Interview-T
