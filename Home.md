@@ -3,6 +3,22 @@
 
 # Competitive landscape survey
 
+Firefox 70.0.1
+
+![](https://i.imgur.com/f6obYlv.png)
+
+Safari 3.0.3
+
+![](https://i.imgur.com/LbgaAQH.png)
+
+Chrome 78.0.3904.97
+
+![](https://i.imgur.com/mL9c7dI.png)
+
+Edge 79.0.309.18
+
+![](https://i.imgur.com/04nwydK.png)
+
 # Research interviews
 
 ## Non-expert interviews
