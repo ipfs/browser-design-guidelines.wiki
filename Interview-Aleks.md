@@ -1,4 +1,3 @@
-# Interview-Aleks
 19 Nov 2019
 Non-expert
 
