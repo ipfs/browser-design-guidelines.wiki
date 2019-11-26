@@ -11,19 +11,19 @@ Findings
 
 Firefox 70.0.1
 
-![](https://i.imgur.com/f6obYlv.png)
+![](https://imgur.com/aWuzMtk)
 
 Safari 3.0.3
 
-![](https://i.imgur.com/LbgaAQH.png)
+![](https://imgur.com/DZhk1ik)
 
 Chrome 78.0.3904.97
 
-![](https://i.imgur.com/mL9c7dI.png)
+![](https://imgur.com/CDvNtok)
 
 Edge 79.0.309.18
 
-![](https://i.imgur.com/04nwydK.png)
+![](https://imgur.com/v0k5x0b)
 
 # Research interviews
 
