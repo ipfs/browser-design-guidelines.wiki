@@ -14,14 +14,16 @@ The Lightning Decision Jam (LDJ) is an excellent format for laying out the issue
 
 ## Findings
 
-Include  a hint in copied URL with IDs/addresses of (n) nodes that are known to have content
+Description
 
-Default to HTTP url to a gateway. people with ipfs shall get redirected
+#### Include  a hint in copied URL with IDs/addresses of (n) nodes that are known to have content
 
-Use p2p notification system in addition to content load
+#### Default to HTTP url to a gateway. people with ipfs shall get redirected
 
-explanatory language in link convention (s/ipfs/share/)
+#### Use p2p notification system in addition to content load
 
-Have gateway pwa with embedded node
+#### Explanatory language in link convention (s/ipfs/share/)
+
+#### Have gateway pwa with embedded node
 
 Really good icons
