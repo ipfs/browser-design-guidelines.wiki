@@ -1,5 +1,5 @@
-# Interview-Ed2
 25 Nov 2019
+
 Expert
 
 Ed is a principal designer at a large and longstanding software company and been working on browsers for the past ten years. He is wary of how p2p will be accepted and keen for it to be well thought out in terms of context and use.
