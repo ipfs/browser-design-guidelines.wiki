@@ -1,5 +1,5 @@
-# Interview-James
 25 Nov 2019
+
 Expert
 
 James works as a browser design for a new and innovative software company focused on privacy and new web business models. He feels that security around where you are with whom you’re connected on the web is generally not well understood by most users but there are also new opportunities for designing around data control.
