@@ -1,8 +1,8 @@
+
 19 Nov 2019
 
 Non-expert
 
-## Summary
 Aleks is an academic and social scientist and uses a browser non-stop for accessing and working on data for research and administration. 
 
 ## Key findings

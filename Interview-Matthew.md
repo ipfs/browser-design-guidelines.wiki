@@ -1,8 +1,8 @@
+
 22 Nov 2019
 
 Non-expert
 
-## Summary
 Matthew is a designer familiar and comfortable with working on and working to put things on the Web. He has many concerns about privacy and doing the right thing with his web browsing but like many, sometimes forgets or lets it fall by the wayside.
 
 ## Key findings

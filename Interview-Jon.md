@@ -1,8 +1,8 @@
+
 21 Nov 2019
 
 Non-expert
 
-## Summary
 Jon is a writer who works on many collaborative platforms throughout the day and constantly uses speciality writing websites as a power user. He is interested in the Web primarily for getting work done and for entertainment.
 
 ## Key findings

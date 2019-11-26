@@ -1,8 +1,8 @@
+
 Non-expert
 
 18 Nov 2019
 
-## Summary
 Nina is a woman with a family concerned about privacy but confused and not sure where to start.
 
 ## Key findings

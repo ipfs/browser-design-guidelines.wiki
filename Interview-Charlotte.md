@@ -1,8 +1,8 @@
+
 19 Nov 2019
 
 Non-expert
 
-## Summary
 Charlotte has background and training in public sector work and is thus fairly versed as well as highly concerned about tracking and malicious actors on the Web.
 
 ## Key findings
