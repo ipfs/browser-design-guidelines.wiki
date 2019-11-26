@@ -1,11 +1,23 @@
-Intent
-
-
 ## Workshop format
 
 We conducted a workshop based on the [Lightning Decision Jam](https://ajsmart.com/courses/lightning-decision-jam/) format to first look at the stakeholder concerns with browsers, the address bar in browsers in particular and P2P. Secondly, we used the workshop to prioritise these issues and concerns to look at possible directions to focus on with future research and design.
 
 ![](https://github.com/ipfs/browser-design-guidelines/blob/master/images/stakeholder-workshop.png)
 
+The Lightning Decision Jam (LDJ) is an excellent format for laying out the issues, starting with everything that anyone can think of as an issue, concern or possible thing to do and then going through rounds of voting and deciding on what is important. Each round produces a more granular set of results. Finally, we come to a graph like we see below where everything is mapped out on the matrix according to how much impact the thing would have and how hard it is to do.
 
-Findings
+![](https://github.com/ipfs/browser-design-guidelines/blob/master/images/workshop-impact-effort.png)
+
+## Findings
+
+Include  a hint in copied URL with IDs/addresses of (n) nodes that are known to have content
+
+Default to HTTP url to a gateway. people with ipfs shall get redirected
+
+Use p2p notification system in addition to content load
+
+explanatory language in link convention (s/ipfs/share/)
+
+Have gateway pwa with embedded node
+
+Really good icons
