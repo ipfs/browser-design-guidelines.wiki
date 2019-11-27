@@ -60,6 +60,10 @@ Description of research interviews and what hoped to accomplish
 
 [**T**][17] is working on cryptography and protocol level development.
 
+**[Yiannis][18]** is a lecturer and research advisor to Protocol Labs
+
+**[Tiff][19]** is a UX manager at a large and very long standing internet software company
+
 #### Key findings
 
 - There has actually been a lot of work to date around the URL bar and communicating to users that they are at a location on the web and there is or isn’t a secure or encrypted connection
@@ -83,6 +87,8 @@ Description of research interviews and what hoped to accomplish
 [15]:	Interview-Ed2
 [16]:	Interview-James
 [17]:	Interview-T
+[18]:	https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Yiannis
+[19]:	https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Tiff
 
 [image-1]:	https://i.imgur.com/4ovh92q.jpg
 [image-2]:	https://i.imgur.com/cGuf84Z.jpg
