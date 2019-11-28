@@ -16,15 +16,15 @@ All the browsers surveyed (as listed below) shared commonalities as do many of t
 
 ### [Safari 3.0.3](https://github.com/ipfs/browser-design-guidelines/wiki/Safari-3.0.3)
 
-![](https://github.com/ipfs/browser-design-guidelines/blob/master/images/Safari-3.0.3-cropped.png)
+![](https://github.com/ipfs/browser-design-guidelines/blob/master/images/Safari13.0.3-1-cropped.png)
 
 ### [Chrome 78.0.3904.97](https://github.com/ipfs/browser-design-guidelines/wiki/Chrome-78.0.3904.97)
 
-![](https://github.com/ipfs/browser-design-guidelines/blob/master/images/Chrome-78.0.3904.97-cropped.png)
+![](https://github.com/ipfs/browser-design-guidelines/blob/master/images/Chrome78.0.3904.97-1-cropped.png)
 
 ### [Edge 79.0.309.18](https://github.com/ipfs/browser-design-guidelines/wiki/Edge-79.0.309.18)
 
-![](https://github.com/ipfs/browser-design-guidelines/blob/master/images/Edge-79.0.309.18-cropped.png)
+![](https://github.com/ipfs/browser-design-guidelines/blob/master/images/Edge79.0.309.18-1-cropped.png)
 
 # Research interviews
 
