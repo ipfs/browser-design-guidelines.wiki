@@ -1,29 +1,30 @@
-
 # Stakeholders workshop
 
 We conducted a remote workshop based on the [Lightning Decision Jam][1] format to first look at the stakeholder concerns with browsers, the address bar in browsers in particular and P2P. Secondly, we used the workshop to prioritise these issues and concerns to look at possible directions to focus on with future research and design.
 
-[Stakeholders workshop][2]
+[Stakeholders workshop](https://github.com/ipfs/browser-design-guidelines/wiki/Stakeholders-workshop)
 
-# Competitive landscape survey
+# Browser survey
 
 ![](https://github.com/ipfs/browser-design-guidelines/blob/master/images/browser-wireframe.png)
 
-[Firefox 70.0.1][3]
+All the browsers surveyed (as listed below) shared commonalities as do many of the other more specialist or experimental browsers currently in release. The common elements, often referred to in the interview with experts and non-experts are oulined above.
 
-![][image-2]
+### [Firefox 70.0.1](https://github.com/ipfs/browser-design-guidelines/wiki/Firefox-70.0.1)
 
-[Safari 3.0.3][4]
+![](https://github.com/ipfs/browser-design-guidelines/blob/master/images/Firefox70.0.1-1-cropped.png)
 
-![][image-3]
+### [Safari 3.0.3](https://github.com/ipfs/browser-design-guidelines/wiki/Safari-3.0.3)
 
-[Chrome 78.0.3904.97][5]
+![](https://github.com/ipfs/browser-design-guidelines/blob/master/images/Safari-3.0.3-cropped.png)
 
-![][image-4]
+### [Chrome 78.0.3904.97](https://github.com/ipfs/browser-design-guidelines/wiki/Chrome-78.0.3904.97)
 
-[Edge 79.0.309.18][6]
+![](https://github.com/ipfs/browser-design-guidelines/blob/master/images/Chrome-78.0.3904.97-cropped.png)
 
-![][image-5]
+### (Edge 79.0.309.18)[https://github.com/ipfs/browser-design-guidelines/wiki/Edge 79.0.309.18]
+
+![](https://github.com/ipfs/browser-design-guidelines/blob/master/images/Edge-79.0.309.18-cropped.png)
 
 # Research interviews
 
@@ -71,29 +72,3 @@ Description of research interviews and what hoped to accomplish
 - There has actually been a lot of work to date around the URL bar and communicating to users that they are at a location on the web and there is or isn’t a secure or encrypted connection
 - The consensus is that there needs to be firm use cases for P2P for users and that it needs to be made ‘cool’ beyond the technical
 - P2P should just work for the user, and they may not care where files are coming from necessarily, but there should be perhaps a distinct non-HTTP feel to what the user is doing
-
-[1]:	https://ajsmart.com/courses/lightning-decision-jam/
-[2]:	Stakeholders-workshop
-[3]:	Firefox-70.0.1
-[4]:	Safari-3.0.3
-[5]:	Chrome-78.0.3904.97
-[6]:	Edge-79.0.309.18
-[7]:	Interview-Aleks
-[8]:	Interview-Basil
-[9]:	Interview-Charlotte
-[10]:	Interview-Dom
-[11]:	Interview-Jon
-[12]:	Interview-Matthew
-[13]:	Interview-Nina
-[14]:	Interview-Ed1
-[15]:	Interview-Ed2
-[16]:	Interview-James
-[17]:	Interview-T
-[18]:	https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Yiannis
-[19]:	https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Tiff
-
-[image-1]:	https://github.com/ipfs/browser-design-guidelines/images/browser-wireframe.png
-[image-2]:	https://i.imgur.com/4ovh92q.jpg
-[image-3]:	https://i.imgur.com/cGuf84Z.jpg
-[image-4]:	https://i.imgur.com/qphn1Hz.jpg
-[image-5]:	https://i.imgur.com/TX8UPVB.jpg
