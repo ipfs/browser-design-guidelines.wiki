@@ -7,8 +7,7 @@ We conducted a remote workshop based on the [Lightning Decision Jam][1] format t
 
 # Competitive landscape survey
 
-![][image-1]
-
+![](https://github.com/ipfs/browser-design-guidelines/blob/master/images/browser-wireframe.png)
 
 [Firefox 70.0.1][3]
 
