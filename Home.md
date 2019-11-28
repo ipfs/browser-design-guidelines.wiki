@@ -7,21 +7,24 @@ We conducted a remote workshop based on the [Lightning Decision Jam][1] format t
 
 # Competitive landscape survey
 
-[Firefox 70.0.1][3]
-
 ![][image-1]
 
-[Safari 3.0.3][4]
+
+[Firefox 70.0.1][3]
 
 ![][image-2]
 
-[Chrome 78.0.3904.97][5]
+[Safari 3.0.3][4]
 
 ![][image-3]
 
-[Edge 79.0.309.18][6]
+[Chrome 78.0.3904.97][5]
 
 ![][image-4]
+
+[Edge 79.0.309.18][6]
+
+![][image-5]
 
 # Research interviews
 
@@ -90,7 +93,8 @@ Description of research interviews and what hoped to accomplish
 [18]:	https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Yiannis
 [19]:	https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Tiff
 
-[image-1]:	https://i.imgur.com/4ovh92q.jpg
-[image-2]:	https://i.imgur.com/cGuf84Z.jpg
-[image-3]:	https://i.imgur.com/qphn1Hz.jpg
-[image-4]:	https://i.imgur.com/TX8UPVB.jpg
+[image-1]:	https://github.com/ipfs/browser-design-guidelines/images/browser-wireframe.png
+[image-2]:	https://i.imgur.com/4ovh92q.jpg
+[image-3]:	https://i.imgur.com/cGuf84Z.jpg
+[image-4]:	https://i.imgur.com/qphn1Hz.jpg
+[image-5]:	https://i.imgur.com/TX8UPVB.jpg
