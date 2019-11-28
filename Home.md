@@ -22,7 +22,7 @@ All the browsers surveyed (as listed below) shared commonalities as do many of t
 
 ![](https://github.com/ipfs/browser-design-guidelines/blob/master/images/Chrome-78.0.3904.97-cropped.png)
 
-### (Edge 79.0.309.18)[https://github.com/ipfs/browser-design-guidelines/wiki/Edge 79.0.309.18]
+### [Edge 79.0.309.18](https://github.com/ipfs/browser-design-guidelines/wiki/Edge-79.0.309.18)
 
 ![](https://github.com/ipfs/browser-design-guidelines/blob/master/images/Edge-79.0.309.18-cropped.png)
 
