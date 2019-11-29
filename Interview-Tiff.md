@@ -47,7 +47,7 @@ Tiff is a UX manager at a large and very long standing internet software company
 - For design stuff would be curious what the advantage of P2P would be over something like Abstract where things are checked in and out. You only want one copy or one thing checking in and out of
 - It has to be easier and more accessible than something I’m already doing like sharing photos
 - If you could automate it somehow more? For instance, kids birthday its on me to figure out which of 50 photos I want to share and email them over to grandpa. The school sends photos via email and then I forward it to the grandparents. If you could take out the middleman then that would be cool, would have a repo of photos that people could put stuff in there and authorise 
-- There is no cloud. The mental model of everybody is that things are beamed up in the cloud and beamed down when you need it. A repo is like this a spot in the cloud for the same purpose. It does’t matter for people that its distributed if you trust other peoples computers.
+- There is no cloud. The mental model of everybody is that things are beamed up in the cloud and beamed down when you need it. A repo is like this a spot in the cloud for the same purpose. It does’t matter for people that it is distributed if you trust other peoples computers.
 - Files came with risks with pirating
 - A Verify for files? People don’t want to dig into the history but just would want a super easy way to know
 - Can contact again in the future

@@ -17,7 +17,7 @@ T is working on cryptography and protocol level development.
 
 - Actually deep down in cryptography working on TLS and HTTPS encryption between browser and website for 4-5 years
 - Working on crypto libraries
-- Started at Mozilla years ago working on lots of time UI features
+- Started years ago working on lots of time UI features for browsers
 - He implemented features such as the dialog when the user clicks the lock icon
 - Didn’t think about URL and how could work
 - Basically encryption is data that isn’t intercepted

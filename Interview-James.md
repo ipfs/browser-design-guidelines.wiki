@@ -50,7 +50,7 @@ James works as a browser design for a new and innovative software company focuse
 - How do you make ad blocking interesting to your friends? That sort of thing without going on and on about it. Put these common occurrences together for them (car site and FB starts giving car ads to you). Maybe this makes it safer - just turn this on and get rid of all the ads - very clear and very direct solution
 - Use cases for lot of people can relate to - pain points at an event devices around and crappy connection - Open Garden and Apple has multi peer connection APIs
 - Its just accessing information privately
-- as long as get the info then they probably don’t care where or how it is getting to them
+- As long as get the info then they probably don’t care where or how it is getting to them
 - Special cases where looking at piece of information or site looks sketch or this article does’t seem accurate
 - Beaker can fork a website and self host a blog and peers connect and access the data - bypass the web infrastructures of servers and dot coms
 - Maybe IPFS can create a content validator or allow people to write TLDRs of articles - plugin that could essentially community layer on the internet possibly rewrite the article as a summary and can others do the same - instead of replacing the web it would be adding a new layer of vetted content

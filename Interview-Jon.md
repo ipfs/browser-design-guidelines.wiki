@@ -15,15 +15,14 @@ Jon is a writer who works on many collaborative platforms throughout the day and
 
 ## Interview notes
 - Writer work perspective quite often in Google Docs or Dropbox or dealing with shared files a lot of the time
-- use thesaurus.com online a thousand times a day
-- shortcuts setup on Mac for cliches and idioms search pages
+- Uses thesaurus.com online a thousand times a day
+- Shortcuts setup on Mac for cliches and idioms search pages
 - Client wise researching client website a lot of the time if writing that
-- Lots of Youtube non-work
-- Lots of blogs
+- Lots of Youtube non-work as well as lots of blogs
 - Limited news sites like Guardian to read news but hates it
 - Always on Amazon
-- Letterbox
-- Cataloguing of stuff want to consume
+- Letterboxd
+- Uses the Web for cataloguing of stuff want to consume
 - Mainly Chrome, recently got a new MacBook and started using Safari a bit more - naturally go to Chrome first
 - Mobile browser a lot - Ecosia for a while and then back to Safari
 - Religiously use Alfred on Mac typing straight into that
@@ -32,7 +31,7 @@ Jon is a writer who works on many collaborative platforms throughout the day and
 - Never type addresses in - would just use launching thing and hope it translates it
 - Part of his job is to help brands, so aware of URLs but not really looking at them - couldn’t tell you difference 
 - When clicking around sometimes look - orientation if the website is not clearly signposted then will look to see where is for instance blog to see where is
-- IF land on blog, someone shared blog link - would delete to go to the blog and delete out after the .com and slash 
+- If land on blog, for instance if someone shared blog link, he would delete to go to the blog and delete out after the .com and slash 
 - Feel the need to work out navigation would rather not have to so has this backup
 - Because inexperienced but used WP sites, know different pages need different addresses (slug) this is the specific point on the website - this is the hierarchy of the website /home /culture and things like that - Guardian website you’re in a section within a section within a section
 - Should be looking for what is going on but otherwise would only notice if big red x or something - no idea what it is if it’s Chrome or the web address is telling me something
