@@ -30,9 +30,13 @@ There is currently quite a bit of opportunity with how people use browsers on th
 
 ![][image-3]
 
+[Safari mobile iOS](https://github.com/ipfs/browser-design-guidelines/wiki/Safari---mobile)
+
 ### [Chrome 78.0.3904.97][7]
 
 ![][image-4]
+
+[Chrome mobile (iOS)](https://github.com/ipfs/browser-design-guidelines/wiki/Chrome-mobile)
 
 ### [Edge 79.0.309.18][8]
 
