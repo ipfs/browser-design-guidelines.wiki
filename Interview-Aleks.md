@@ -7,8 +7,8 @@ Aleks is an academic and social scientist and uses a browser non-stop for access
 
 ## Key findings
 - Uses bookmarks especially for links that look long or convoluted and doesn’t understand what they do
-- Never looks for the padlock icon and generally doesn’t have any trust issues with URLs or the address bar, especially if the domain is from a trusted company or organisation
-- He’s warned constantly by his university about links and internet safety
+- Never looks for the padlock icon and generally doesn’t have any trust issues with URLs or the address bar, especially if the domain is from a trusted company or organisation. However, he is warned constantly by his university about links and internet safety
+- Has an understanding of nesting files and folders with websites and addresses
 - Doesn’t necessarily know or understand what P2P is
 
 ## Interview notes
