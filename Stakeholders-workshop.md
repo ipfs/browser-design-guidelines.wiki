@@ -16,9 +16,19 @@ The Lightning Decision Jam (LDJ) is an excellent format for laying out the issue
 
 The Impact-Effort Matrix resulted in ideas around what could amount to semi-transparent actions to the user which could be quite intersting. This goes along with user and expert research around the end-user actually needs to know and see and trusting that all is well otherwise with the actions and transactions involved. Complementing this is the idea of having notifications and alerting the user that they would be in a p2p mode in the browser.
 
+In terms of impact vs effort the results would be the following
+
 1. Include  a hint in copied URL with IDs/addresses of (n) nodes that are known to have content
 2. Default to HTTP url to a gateway. people with ipfs shall get redirected
 3. Use p2p notification system in addition to content load
 4. Explanatory language in link convention (s/ipfs/share/)
 5. Have gateway pwa with embedded node
 6. Really good icons
+
+However, in terms of time taken to develop they would be ranked as follows
+1. Really good icons
+2. Explanatory language in link convention (s/ipfs/share/)
+3. Use p2p notification system in addition to content load
+4. Default to HTTP url to a gateway. people with ipfs shall get redirected
+5. Have gateway pwa with embedded node
+6. Include  a hint in copied URL with IDs/addresses of (n) nodes that are known to have content
