@@ -75,9 +75,9 @@ Description of research interviews and what hoped to accomplish
 
 ## Expert interviews
 
-**[Ed1][16]** is an experienced developer working on archival systems for cultural heritage institutions and museums and very involved in working with P2P protocols and file stores. While working heavily in the sector Ed is very skeptical about user uptake for P2P technologies and think efforts should be instead concentrated on the academic and scientific sectors.
+**[Ed](https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Ed)** is an experienced developer working on archival systems for cultural heritage institutions and museums and very involved in working with P2P protocols and file stores. While working heavily in the sector Ed is very skeptical about user uptake for P2P technologies and think efforts should be instead concentrated on the academic and scientific sectors.
 
-**[Ed2][17]** is a principal designer at a large and longstanding software company and been working on browsers for the past ten years. He is wary of how p2p will be accepted and keen for it to be well thought out in terms of context and use.
+**[Stephen](https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Stephen)** is a principal designer at a large and longstanding software company and been working on browsers for the past ten years. He is wary of how p2p will be accepted and keen for it to be well thought out in terms of context and use.
 
 **[James][18]** works as a browser design for a new and innovative software company focused on privacy and new web business models. He feels that security around where you are with whom you’re connected on the web is generally not well understood by most users but there are also new opportunities for designing around data control.
 
@@ -108,8 +108,6 @@ Description of research interviews and what hoped to accomplish
 [13]:	https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Jon
 [14]:	https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Matthew
 [15]:	https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Nina
-[16]:	https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Ed1
-[17]:	https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Ed2
 [18]:	https://github.com/ipfs/browser-design-guidelines/wiki/Interview-James
 [19]:	https://github.com/ipfs/browser-design-guidelines/wiki/Interview-T
 [20]:	https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Yiannis
