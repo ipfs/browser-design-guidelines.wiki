@@ -3,7 +3,7 @@
 
 Expert
 
-Ed is a principal designer at a large and longstanding software company and been working on browsers for the past ten years. He is wary of how p2p will be accepted and keen for it to be well thought out in terms of context and use.
+Stephen is a principal designer at a large and longstanding software company and been working on browsers for the past ten years. He is wary of how p2p will be accepted and keen for it to be well thought out in terms of context and use.
 
 ## Key findings
 - URLs now have tokens and strings interpreted by the website with content, making them not hierarchal anymore. Therefore any design around this should reflect it being non-hierarchal.
