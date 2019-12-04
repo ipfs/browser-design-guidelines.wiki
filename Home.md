@@ -22,23 +22,23 @@ This common language as established by the current browser use and as explored t
 
 There is currently quite a bit of opportunity with how people use browsers on the Internet and that goes for the URL bar as well. With exploring P2P integration in particular it would likely need to happen here for the user, both as it relates to and displays the security of the connection and then the authenticity of the connection displayed there. There should be a lot of additional exploration in communicating the implications of P2P as well as subtle and available controls to being involved in a P2P network in terms of content, connectivity and security.
 
-### [Firefox 70.0.1][5]
+### [Firefox 70.0.1](https://github.com/ipfs/browser-design-guidelines/wiki/Firefox-70.0.1)
 
 ![](https://github.com/ipfs/browser-design-guidelines/blob/master/images/Firefox70.0.1-1-cropped.png)
 
-### [Safari 3.0.3][6]
+### [Safari 3.0.3](https://github.com/ipfs/browser-design-guidelines/wiki/Safari-3.0.3)
 
 ![](https://github.com/ipfs/browser-design-guidelines/blob/master/images/Safari13.0.3-1-cropped.png)
 
 [Safari mobile iOS](https://github.com/ipfs/browser-design-guidelines/wiki/Safari---mobile)
 
-### [Chrome 78.0.3904.97][7]
+### [Chrome 78.0.3904.97](https://github.com/ipfs/browser-design-guidelines/wiki/Chrome-78.0.3904.97)
 
 ![](https://github.com/ipfs/browser-design-guidelines/blob/master/images/Chrome78.0.3904.97-1-cropped.png)
 
 [Chrome mobile (iOS)](https://github.com/ipfs/browser-design-guidelines/wiki/Chrome-mobile)
 
-### [Edge 79.0.309.18][8]
+### [Edge 79.0.309.18](https://github.com/ipfs/browser-design-guidelines/wiki/Edge-79.0.309.18)
 
 ![](https://github.com/ipfs/browser-design-guidelines/blob/master/images/Edge79.0.309.18-1-cropped.png)
 
@@ -97,7 +97,7 @@ Description of research interviews and what hoped to accomplish
 [2]:	
 [3]:	
 [4]:	https://github.com/ipfs/browser-design-guidelines#design
-[5]:	https://github.com/ipfs/browser-design-guidelines/wiki/Firefox-70.0.1
-[6]:	https://github.com/ipfs/browser-design-guidelines/wiki/Safari-3.0.3
-[7]:	https://github.com/ipfs/browser-design-guidelines/wiki/Chrome-78.0.3904.97
-[8]:	https://github.com/ipfs/browser-design-guidelines/wiki/Edge-79.0.309.18
+[5]:	
+[6]:	
+[7]:	
+[8]:	
