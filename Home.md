@@ -2,17 +2,17 @@
 
 We conducted a remote workshop based on the [Lightning Decision Jam][1] format to first look at the stakeholder concerns with browsers, the address bar in browsers in particular and P2P. Secondly, we used the workshop to prioritise these issues and concerns to look at possible directions to focus on with future research and design.
 
-[Stakeholders workshop][1]
+[Stakeholders workshop](https://github.com/ipfs/browser-design-guidelines/wiki/Stakeholders-workshop)
 
 # Browser survey
 
 All the browsers surveyed (as listed below) shared commonalities as do many of the other more specialist or experimental browsers currently in release. The common elements, often referred to in the interview with experts and non-experts are outlined above.
 
-We started with this survey to establish the commonalities and baselines between the current browser stack. From this we could continue into exploring in detail through user research what works and what doesn’t with that as is outlined with the [non-expert][2] and [expert][3] research.
+We started with this survey to establish the commonalities and baselines between the current browser stack. From this we could continue into exploring in detail through user research what works and what doesn’t with that as is outlined with the [non-expert](https://github.com/ipfs/browser-design-guidelines/wiki#non-expert-interviews) and [expert](https://github.com/ipfs/browser-design-guidelines/wiki#expert-interviews) research.
 
 This common language as established by the current browser use and as explored through talking to users and experts will go on to set the context both for the use cases, design patterns and visual treatments developed in the [design phase][4]. Also, this common browser use language will be useful in orienting people in future explorations and presentations.
 
-![][image-1]
+![](https://github.com/ipfs/browser-design-guidelines/blob/master/images/browser-wireframe.png)
 
 **URL**- The most common and absolute basic that the browsers show, although there is some talk about getting rid of it, is the URL. This is the actual web address showing the protocol, for instance HTTP, and the domain as well as any subdomain and files and folders and other structures pointing to an IP address on the Internet. While not largely understood amongst users, and changing in length and complexity as web technologies have drastically evolved, it is almost synonymous with the internet and it can be used as location understanding fallback and generally agreed that should remain in some form. While almost always displayed as a flat list of letters and numbers there is some opportunity in how it can be displayed as well as providing additional user controls and alerts as to what is going on there.
 
@@ -24,23 +24,23 @@ There is currently quite a bit of opportunity with how people use browsers on th
 
 ### [Firefox 70.0.1][5]
 
-![][image-2]
+![](https://github.com/ipfs/browser-design-guidelines/blob/master/images/Firefox70.0.1-1-cropped.png)
 
 ### [Safari 3.0.3][6]
 
-![][image-3]
+![](https://github.com/ipfs/browser-design-guidelines/blob/master/images/Safari13.0.3-1-cropped.png)
 
 [Safari mobile iOS](https://github.com/ipfs/browser-design-guidelines/wiki/Safari---mobile)
 
 ### [Chrome 78.0.3904.97][7]
 
-![][image-4]
+![](https://github.com/ipfs/browser-design-guidelines/blob/master/images/Chrome78.0.3904.97-1-cropped.png)
 
 [Chrome mobile (iOS)](https://github.com/ipfs/browser-design-guidelines/wiki/Chrome-mobile)
 
 ### [Edge 79.0.309.18][8]
 
-![][image-5]
+![](https://github.com/ipfs/browser-design-guidelines/blob/master/images/Edge79.0.309.18-1-cropped.png)
 
 ### Out-of-scope
 
@@ -52,19 +52,19 @@ Description of research interviews and what hoped to accomplish
 
 ## Non-expert interviews
 
-**[Aleks][9]** is an academic and social scientist and uses a browser non-stop for accessing and working on data for research and administration. 
+**[Aleks](https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Aleks)** is an academic and social scientist and uses a browser non-stop for accessing and working on data for research and administration. 
 
-**[Basil][10]** is an entrepreneur in the sports and entertainment sector and very interested in data. He has a wide and varied experience with many browsers and the Internet in many countries.
+**[Basil](https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Basil)** is an entrepreneur in the sports and entertainment sector and very interested in data. He has a wide and varied experience with many browsers and the Internet in many countries.
 
-**[Charlotte][11]** has background and training in public sector work and is thus fairly versed as well as highly concerned about tracking and malicious actors on the Web.
+**[Charlotte](https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Charlotte)** has background and training in public sector work and is thus fairly versed as well as highly concerned about tracking and malicious actors on the Web.
 
-**[Dom][12]** works in personal and business finance and almost all of his professional practice work is in a browser. He is interested in seeing context around what he is finding and where he is on the Web.
+**[Dom](https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Dom)** works in personal and business finance and almost all of his professional practice work is in a browser. He is interested in seeing context around what he is finding and where he is on the Web.
 
-**[Jon][13]** is a writer who works on many collaborative platforms throughout the day and constantly uses speciality writing websites as a power user. He is interested in the Web primarily for getting work done and for entertainment.
+**[Jon](https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Jon)** is a writer who works on many collaborative platforms throughout the day and constantly uses speciality writing websites as a power user. He is interested in the Web primarily for getting work done and for entertainment.
 
-**[Matthew][14]** is a designer familiar and comfortable with working on and working to put things on the Web. He has many concerns about privacy and doing the right thing with his web browsing but like many, sometimes forgets or lets it fall by the wayside.
+**[Matthew](https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Matthew)** is a designer familiar and comfortable with working on and working to put things on the Web. He has many concerns about privacy and doing the right thing with his web browsing but like many, sometimes forgets or lets it fall by the wayside.
 
-**[Nina][15]** Nina is a woman with a family concerned about privacy but confused and not sure where to start.
+**[Nina](https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Nina)** Nina is a woman with a family concerned about privacy but confused and not sure where to start.
 
 #### Key findings
 
@@ -79,13 +79,13 @@ Description of research interviews and what hoped to accomplish
 
 **[Stephen](https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Stephen)** is a principal designer at a large and longstanding software company and been working on browsers for the past ten years. He is wary of how p2p will be accepted and keen for it to be well thought out in terms of context and use.
 
-**[James][18]** works as a browser design for a new and innovative software company focused on privacy and new web business models. He feels that security around where you are with whom you’re connected on the web is generally not well understood by most users but there are also new opportunities for designing around data control.
+**[James](https://github.com/ipfs/browser-design-guidelines/wiki/Interview-James)** works as a browser design for a new and innovative software company focused on privacy and new web business models. He feels that security around where you are with whom you’re connected on the web is generally not well understood by most users but there are also new opportunities for designing around data control.
 
-**[T][19]** is working on cryptography and protocol level development.
+**[T](https://github.com/ipfs/browser-design-guidelines/wiki/Interview-T)** is working on cryptography and protocol level development.
 
-**[Yiannis][20]** is a lecturer and research advisor to Protocol Labs
+**[Yiannis](https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Yiannis)** is a lecturer and research advisor to Protocol Labs
 
-**[Tiff][21]** is a UX manager at a large and very long standing internet software company
+**[Tiff](https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Tiff)** is a UX manager at a large and very long standing internet software company
 
 #### Key findings
 
@@ -93,28 +93,11 @@ Description of research interviews and what hoped to accomplish
 - The consensus is that there needs to be firm use cases for P2P for users and that it needs to be made ‘cool’ beyond the technical
 - P2P should just work for the user, and they may not care where files are coming from necessarily, but there should be perhaps a distinct non-HTTP feel to what the user is doing
 
-[1]:	https://github.com/ipfs/browser-design-guidelines/wiki/Stakeholders-workshop
-[2]:	https://github.com/ipfs/browser-design-guidelines/wiki#non-expert-interviews
-[3]:	https://github.com/ipfs/browser-design-guidelines/wiki#expert-interviews
+[1]:	
+[2]:	
+[3]:	
 [4]:	https://github.com/ipfs/browser-design-guidelines#design
 [5]:	https://github.com/ipfs/browser-design-guidelines/wiki/Firefox-70.0.1
 [6]:	https://github.com/ipfs/browser-design-guidelines/wiki/Safari-3.0.3
 [7]:	https://github.com/ipfs/browser-design-guidelines/wiki/Chrome-78.0.3904.97
 [8]:	https://github.com/ipfs/browser-design-guidelines/wiki/Edge-79.0.309.18
-[9]:	https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Aleks
-[10]:	https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Basil
-[11]:	https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Charlotte
-[12]:	https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Dom
-[13]:	https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Jon
-[14]:	https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Matthew
-[15]:	https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Nina
-[18]:	https://github.com/ipfs/browser-design-guidelines/wiki/Interview-James
-[19]:	https://github.com/ipfs/browser-design-guidelines/wiki/Interview-T
-[20]:	https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Yiannis
-[21]:	https://github.com/ipfs/browser-design-guidelines/wiki/Interview-Tiff
-
-[image-1]:	https://github.com/ipfs/browser-design-guidelines/blob/master/images/browser-wireframe.png
-[image-2]:	https://github.com/ipfs/browser-design-guidelines/blob/master/images/Firefox70.0.1-1-cropped.png
-[image-3]:	https://github.com/ipfs/browser-design-guidelines/blob/master/images/Safari13.0.3-1-cropped.png
-[image-4]:	https://github.com/ipfs/browser-design-guidelines/blob/master/images/Chrome78.0.3904.97-1-cropped.png
-[image-5]:	https://github.com/ipfs/browser-design-guidelines/blob/master/images/Edge79.0.309.18-1-cropped.png
