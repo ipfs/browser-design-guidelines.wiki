@@ -12,6 +12,7 @@ Ed is an experienced developer working on archival systems for cultural heritage
 - URLs and the address bar should probably stay just the way it is as users hardly use them but still needs to be there
 - The average person doesn’t care where the data actually is
 - P2P has very high barrier to entry as many average users don’t understand the advantages and why it may be worthwhile for them
+- P2P efforts should be using academic and scientific publishing and archiving as a use case as immutability and permanence are vital
 
 ## Interview notes
 - Works in cultural heritage and archives for 7 years, largely for the V&A and British Library - working especially around GLAM in the sector
