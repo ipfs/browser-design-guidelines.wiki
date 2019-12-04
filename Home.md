@@ -10,7 +10,7 @@ All the browsers surveyed (as listed below) shared commonalities as do many of t
 
 We started with this survey to establish the commonalities and baselines between the current browser stack. From this we could continue into exploring in detail through user research what works and what doesn’t with that as is outlined with the [non-expert](https://github.com/ipfs/browser-design-guidelines/wiki#non-expert-interviews) and [expert](https://github.com/ipfs/browser-design-guidelines/wiki#expert-interviews) research.
 
-This common language as established by the current browser use and as explored through talking to users and experts will go on to set the context both for the use cases, design patterns and visual treatments developed in the [design phase][4]. Also, this common browser use language will be useful in orienting people in future explorations and presentations.
+This common language as established by the current browser use and as explored through talking to users and experts will go on to set the context both for the use cases, design patterns and visual treatments developed in the [design phase](https://github.com/ipfs/browser-design-guidelines#design). Also, this common browser use language will be useful in orienting people in future explorations and presentations.
 
 ![](https://github.com/ipfs/browser-design-guidelines/blob/master/images/browser-wireframe.png)
 
@@ -92,12 +92,3 @@ Description of research interviews and what hoped to accomplish
 - There has actually been a lot of work to date around the URL bar and communicating to users that they are at a location on the web and there is or isn’t a secure or encrypted connection
 - The consensus is that there needs to be firm use cases for P2P for users and that it needs to be made ‘cool’ beyond the technical
 - P2P should just work for the user, and they may not care where files are coming from necessarily, but there should be perhaps a distinct non-HTTP feel to what the user is doing
-
-[1]:	
-[2]:	
-[3]:	
-[4]:	https://github.com/ipfs/browser-design-guidelines#design
-[5]:	
-[6]:	
-[7]:	
-[8]:	
