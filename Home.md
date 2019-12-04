@@ -42,6 +42,10 @@ There is currently quite a bit of opportunity with how people use browsers on th
 
 ![][image-5]
 
+### Out-of-scope
+
+There are only two mobile browsers covered within this survey which are [Safari mobile iOS](https://github.com/ipfs/browser-design-guidelines/wiki/Safari---mobile) and [Chrome mobile (iOS)](https://github.com/ipfs/browser-design-guidelines/wiki/Chrome-mobile). For the purposes of this body of research, and due to the nature and maturity of the web security model in mobile browsers, other's are left out of investigation.
+
 # Research interviews
 
 Description of research interviews and what hoped to accomplish
