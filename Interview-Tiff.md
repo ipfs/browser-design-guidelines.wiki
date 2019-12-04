@@ -8,7 +8,7 @@ Tiff is a UX manager at a large and very long standing internet software company
 ## Key findings
 - People are talking about ads and tracking feeling defeated, thinking “What can I do about it?” We have to look for the opportunities and show them impact
 - Nobody knows how to connect to or be part of P2P or how easy or hard it might be
-- It has to be easier and more accessible than something I’m already doing like sharing photos
+- Using P2P has to be an easier and more accessible version with something I’m already doing like sharing photos
 - Users are concerned more with authenticity than the history of a file and don’t want to dig into the history but just would want a super easy way to know just in case
 
 ## Interview notes
