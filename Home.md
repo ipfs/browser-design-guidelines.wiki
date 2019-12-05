@@ -12,6 +12,15 @@ We started with this survey to establish the commonalities and baselines between
 
 This common language as established by the current browser use and as explored through talking to users and experts will go on to set the context both for the use cases, design patterns and visual treatments developed in the [design phase](https://github.com/ipfs/browser-design-guidelines#design). Also, this common browser use language will be useful in orienting people in future explorations and presentations.
 
+#### Features comparison
+
+| Browser | Padlock | URL display customisation | Padlock | Bookmark | Privacy controls (shield) |
+| --- | --- | --- | --- | --- | --- |
+| Firefox 70.0.1 | yes | no | yes | yes | yes |
+| Safari 3.0.3 | yes | yes | yes | yes | no |
+| Chrome 78.0.3904.97 | yes | no | yes | yes | no |
+| Edge 79.0.309.18 | yes | no | yes | yes | no |
+
 ![](https://github.com/ipfs/browser-design-guidelines/blob/master/images/browser-wireframe.png)
 
 **URL**- The most common and absolute basic that the browsers show, although there is some talk about getting rid of it, is the URL. This is the actual web address showing the protocol, for instance HTTP, and the domain as well as any subdomain and files and folders and other structures pointing to an IP address on the Internet. While not largely understood amongst users, and changing in length and complexity as web technologies have drastically evolved, it is almost synonymous with the internet and it can be used as location understanding fallback and generally agreed that should remain in some form. While almost always displayed as a flat list of letters and numbers there is some opportunity in how it can be displayed as well as providing additional user controls and alerts as to what is going on there.
