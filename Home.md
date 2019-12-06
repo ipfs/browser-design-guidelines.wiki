@@ -14,12 +14,12 @@ This common language as established by the current browser use and as explored t
 
 #### Features comparison
 
-| Browser | Padlock | URL display customisation | Padlock | Bookmark | Privacy controls (shield) |
-| --- | --- | --- | --- | --- | --- |
-| Firefox 70.0.1 | yes | no | yes | yes | yes |
-| Safari 3.0.3 | yes | yes | yes | yes | no |
-| Chrome 78.0.3904.97 | yes | no | yes | yes | no |
-| Edge 79.0.309.18 | yes | no | yes | yes | no |
+| Browser | Padlock | Bookmark | Privacy controls (shield) |
+| --- | --- | --- | --- |
+| Firefox 70.0.1 | yes | yes | yes |
+| Safari 3.0.3 | yes | yes | no |
+| Chrome 78.0.3904.97 | yes | yes | no |
+| Edge 79.0.309.18 | yes | yes | no |
 
 ![](https://github.com/ipfs/browser-design-guidelines/blob/master/images/browser-wireframe.png)
 
