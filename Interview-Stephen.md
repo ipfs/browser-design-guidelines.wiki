@@ -7,6 +7,7 @@ Stephen is a principal designer at a large and longstanding software company and
 
 ## Key findings
 - URLs now have tokens and strings interpreted by the website with content, making them not hierarchal anymore. Therefore any design around this should reflect it being non-hierarchal.
+- The URL is a human readable way to map words to IP addresses to take you to the right spot
 - The URLs is largely not that useful for most users, but simplifying it doesn’t get your anywhere and just breaks things for people who actually use it
 - The main barrier to entry with p2p is how do they get there how does it work with people’s existing work flows and patterns
 - P2P if it’s going to be useable for people needs to not rely on regular browser conventions and probably look and feel drastically different
